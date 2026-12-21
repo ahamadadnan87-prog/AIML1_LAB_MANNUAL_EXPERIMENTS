@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy</title>
+
+    <style>
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #ffffff;
+  padding:12px;
+}
+
+.container {
+  border: 1.5px solid #000000;
+  padding: 10px 12px 16px;
+  max-width: 100%;
+}
+
+.header {
+  background-color: #d9d9d9;
+  padding: 10px 16px;
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.header h1 {
+  font-size: 20px;
+  font-weight: normal;
+  color: #111111;
+}
+
+.header .highlight {
+  color: #d93829;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.nav-row:last-child {
+  margin-bottom: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #1a237e;
+  font-size: 16px;
+  padding: 6px 8px;
+  display: inline-block;
+}
+
+.blue-btn {
+  background-color: #add8e6;
+}
+
+.green-btn {
+  background-color: #90ee90;
+}
+.link:hover {
+  opacity: 0.85;
+  text-decoration: underline;
+}
+
+</style>
+   </head>
+
+<body>
+
+  <div class="container">
+    <header class="header">
+      <h1>My <span class="highlight">Website</span> Navigation</h1>
+    </header>
+
+    <div class="row">
+      <a href="#home" class="link blue-btn">Home</a>
+      <a href="#about" class="link blue-btn">About</a>
+      <a href="#services" class="link blue-btn">Services</a>
+      <a href="#contact" class="link blue-btn">Contact</a>
+    </div>
+
+    <div class="row">
+      <a href="#dashboard" class="link green-btn">Dashboard</a>
+      <a href="#profile" class="link green-btn">Profile</a>
+      <a href="#messages" class="link green-btn">Messages</a>
+      <a href="#logout" class="link green-btn">Logout</a>
+    </div>
+  </div>
+</body>
+</html>
+

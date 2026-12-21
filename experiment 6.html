@@ -1,15 +1,110 @@
-<<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>ShopEasy</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            margin: 20px;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            border: 1px solid #999;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .header {
+            background: #222;
+            color: white;
+            padding: 12px;
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            width: 300px;
+            margin: auto;
+            border: 1px solid #ddd;
+            padding: 15px;
+            box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .shirt {
+            width: 120px;
+            height: 150px;
+            background: green;
+            margin: auto;
+            clip-path: polygon(20% 0%, 80% 0%, 100% 20%, 85% 35%, 85% 100%, 15% 100%, 15% 35%, 0% 20%);
+        }
+
+        h3 {
+            text-align: left;
+            margin-bottom: 5px;
+        }
+
+        p {
+            text-align: left;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .price {
+            text-align: left;
+            color: green;
+            font-weight: bold;
+        }
+
+        .old {
+            color: gray;
+            text-decoration: line-through;
+            margin-left: 5px;
+        }
+
+        button {
+            width: 100%;
+            background: #1e73ff;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background: #0056d6;
+        }
+    </style>
 </head>
-<body align="center"</align>>
-    <link rel="stylesheet" href="experiment6.css">
-    <div>
-        <h2>ShopEasy</h2>
-        
+
+<body>
+
+    <div class="container">
+        <div class="header">ShopEasy</div>
+
+        <div class="card">
+            <div class="shirt"></div>
+
+            <h3>Classic Cotton T-Shirt</h3>
+            <p>Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+
+            <div class="price">
+                ₹799 <span class="old">₹1,499</span>
+            </div>
+
+            <button>Add to Cart</button>
+        </div>
     </div>
+
 </body>
+
 </html>
